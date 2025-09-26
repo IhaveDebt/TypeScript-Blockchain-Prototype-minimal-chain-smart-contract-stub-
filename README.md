@@ -1,0 +1,1 @@
+# TypeScript-Blockchain-Prototype-minimal-chain-smart-contract-stub-
